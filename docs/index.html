@@ -214,6 +214,12 @@ footer{padding-left:var(--gutter);padding-right:var(--gutter)}
 #page-home .flyer-row{max-width:none}
 @media(min-width:769px){#page-home .hero{box-sizing:content-box;max-width:1100px;margin-left:auto;margin-right:auto}}
 .client-logo-type{overflow-wrap:anywhere}
+/* NEXT UP with flyer */
+.next-up-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:3rem;align-items:start}
+.next-up-flyer{margin:0;display:flex;flex-direction:column;gap:1rem}
+.next-up-flyer img{width:100%;height:auto;display:block}
+.next-up-flyer .ticket-link{align-self:flex-end}
+@media(max-width:768px){.next-up-grid{grid-template-columns:minmax(0,1fr);gap:1.5rem}}
 </style>
 </head>
 <body>
@@ -259,14 +265,17 @@ footer{padding-left:var(--gutter);padding-right:var(--gutter)}
 
     <section class="next-up-section">
       <p class="section-title">Next Up</p>
-      <div class="coming-up-item">
+      <div class="coming-up-item next-up-grid">
         <div class="coming-up-name-wrap">
-          <a class="coming-up-title" href="https://fairground-festival.de/" target="_blank">Fairground Festival</a>
-          <p class="coming-up-context">Messe Hannover, Halls 2–4, Hannover · 28 Nov 2026 · from 17:00</p>
-          <p class="coming-up-subtitle">One of Germany's major indoor electronic music festivals, with over 50 acts across five stages at the Hannover Exhibition Center, headlined by Amelie Lens, Charlotte de Witte and more.</p>
-          <p class="coming-up-role">In charge of the Harder Styles Stage</p>
-          <a class="btn ticket-link" href="https://fairground-festival.de/" target="_blank">More info →</a>
+          <a class="coming-up-title" href="https://ra.co/events/2592762" target="_blank">African Acid Is The Future: 12th Anniversary</a>
+          <p class="coming-up-context">90mil, Berlin · 5 Dec 2026 · from 20:00</p>
+          <p class="coming-up-subtitle">Maryisonacid and the AAITF family celebrate twelve years with a dinner by Table by Farrah, a group exhibition, live performances by Nkisi, Dauwd and Yves B Golden, and a club night until morning.</p>
+          <p class="coming-up-role">Production</p>
         </div>
+        <figure class="next-up-flyer">
+          <img src="images/aaitf-12-flyer.jpg" alt="African Acid Is The Future, 12 Year Anniversary flyer, Saturday 5 Dec, 20:00 to late" loading="lazy" decoding="async">
+          <a class="btn ticket-link" href="https://ra.co/events/2592762" target="_blank">More info →</a>
+        </figure>
       </div>
     </section>
 
